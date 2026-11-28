@@ -467,7 +467,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 41e6df54387b2684f8d96a7ed53d9bea, type: 3}
   - {fileID: 21300000, guid: 0d6d01168aa765341b9df8df998ed7ea, type: 3}
   _fat: {fileID: 936526312}
-  _moneyPerPhases: 75
+  _moneyPerPhases: 100
   DidWin: 0
 --- !u!1 &619394800
 GameObject:
@@ -1014,7 +1014,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 2.67, y: 0}
-  m_Radius: 6.85
+  m_Radius: 4.69
 --- !u!1 &1294410072
 GameObject:
   m_ObjectHideFlags: 0
