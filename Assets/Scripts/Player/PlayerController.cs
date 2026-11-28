@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using static UnityEngine.GraphicsBuffer;
 
 namespace OneHourJam.Player
 {
@@ -7,6 +8,9 @@ namespace OneHourJam.Player
     {
         [SerializeField]
         private float _speed;
+
+        [SerializeField]
+        private GameObject _renderer;
 
         private Vector2 _mov;
 
@@ -20,6 +24,12 @@ namespace OneHourJam.Player
         private void Update()
         {
             _rb.linearVelocity = _mov * _speed;
+
+            if (_mov.magnitude > 0f)
+            {
+                // https://discussions.unity.com/t/lookat-2d-equivalent/88118/12
+                transform.right = _mov;
+            }
         }
 
         public void OnMove(InputAction.CallbackContext value)
