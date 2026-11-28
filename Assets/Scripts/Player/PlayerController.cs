@@ -26,7 +26,7 @@ namespace OneHourJam.Player
 
         private void Update()
         {
-            if (!TimerManager.Instance.CanPlay)
+            if (!TimerManager.Instance.CanPlay || RewardManager.Instance.DidWin)
             {
                 _rb.linearVelocity = Vector2.zero;
                 return;

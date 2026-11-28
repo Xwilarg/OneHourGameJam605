@@ -20,7 +20,12 @@ namespace OneHourJam.Reward
         private Sprite[] _dragonImages;
 
         [SerializeField]
+        private GameObject _fat;
+
+        [SerializeField]
         private int _moneyPerPhases;
+
+        public bool DidWin;
 
         private int _moneyLayer;
 
@@ -32,7 +37,7 @@ namespace OneHourJam.Reward
 
             UpdateDisplay();
 
-            SpawnAround(Vector2.zero, 100, 200);
+            SpawnAround(Vector2.zero, 100, 400);
         }
 
         private int _money;
@@ -52,6 +57,11 @@ namespace OneHourJam.Reward
         private void UpdateDisplay()
         {
             _moneyText.text = $"Money: {Money}";
+
+            int phase = Mathf.Clamp(_money / _moneyPerPhases, 0, _dragonImages.Length - 1);
+            DidWin = phase == _dragonImages.Length - 1;
+            _dragon.sprite = _dragonImages[phase];
+            _fat.SetActive(DidWin);
         }
 
         public void SpawnAround(Vector2 refPoint, int range, int count)

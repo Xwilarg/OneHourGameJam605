@@ -26,7 +26,10 @@ namespace OneHourJam.Reward
 
         private void Update()
         {
+            if (_time < 0f || RewardManager.Instance.DidWin) return;
+
             _time -= Time.deltaTime;
+            if (_time < 0f) _time = 0f;
 
             _timeDisplay.text = $"{Mathf.FloorToInt(_time / 60f):00}:{Mathf.FloorToInt(_time % 60f):00}";
         }
