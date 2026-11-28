@@ -306,7 +306,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.2009167, g: 0.4056604, b: 0.23357318, a: 0}
+  m_BackGroundColor: {r: 0.56078434, g: 0.627451, b: 0.47843137, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -467,7 +467,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 41e6df54387b2684f8d96a7ed53d9bea, type: 3}
   - {fileID: 21300000, guid: 0d6d01168aa765341b9df8df998ed7ea, type: 3}
   _fat: {fileID: 936526312}
-  _moneyPerPhases: 50
+  _moneyPerPhases: 75
   DidWin: 0
 --- !u!1 &619394800
 GameObject:
